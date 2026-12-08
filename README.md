@@ -14,3 +14,6 @@ Deploy folder ini ke hosting HTTPS (mis. GitHub Pages, Netlify, atau Vercel). Se
 Lalu kirim ulang undangan admin. Jangan gunakan `localhost:3000` untuk produksi.
 
 Jangan pernah menaruh service_role/secret key di browser. Gunakan hanya publishable key.
+
+
+Logo resmi TPQ Nur Fatimah ditampilkan pada header aplikasi. Pastikan file `tpq-nur-fatimah-logo.webp` tetap berada satu folder dengan `index.html`.
